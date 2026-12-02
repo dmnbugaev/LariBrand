@@ -5,6 +5,7 @@ import YandexMetrika from '../components/YandexMetrika'
 import LocalBusinessSchema from '../components/LocalBusinessSchema'
 import FloatingBookingButton from '../components/ui/FloatingBookingButton'
 import PromoPopup from '../components/PromoPopup'
+import SeasonalDecor from '../components/seasonal/SeasonalDecor'
 import { MenuProvider } from '../context/MenuContext'
 import './globals.css'
 
@@ -108,6 +109,7 @@ export default function RootLayout({ children }: RootLayoutProps) {
           <FloatingBookingButton />
           <PromoPopup />
           <CookieConsent />
+          <SeasonalDecor />
           <YandexMetrika />
         </MenuProvider>
       </body>

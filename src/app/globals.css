@@ -210,4 +210,17 @@
     }
   }
 
+  /* --- Seasonal (New Year) decor --- */
+  @keyframes seasonalFadeIn {
+    from { opacity: 0; }
+    to   { opacity: 1; }
+  }
+  .seasonal-fade-in { animation: seasonalFadeIn 1s ease both; }
+
+  @media (prefers-reduced-motion: reduce) {
+    .seasonal-fade-in {
+      animation: none;
+    }
+  }
+
 }
