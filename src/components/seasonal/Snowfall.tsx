@@ -18,7 +18,7 @@ interface Snowflake {
 // Мягкий серо-голубой: заметен и на белом фоне сайта, и на бежевом футере.
 const FLAKE_COLOR = '150, 170, 188'
 const SPRITES = [1, 2, 3, 4, 5, 6].map((n) => `/seasonal/snow/snow-${n}.png`)
-const MAX_FLAKES = 18
+const MAX_FLAKES = 44
 const MAX_DPR = 2
 
 /**
@@ -96,7 +96,7 @@ export default function Snowfall() {
       canvas.width = Math.round(width * dpr)
       canvas.height = Math.round(height * dpr)
       ctx.setTransform(dpr, 0, 0, dpr, 0, 0)
-      const count = Math.round(Math.min(width / 64, MAX_FLAKES))
+      const count = Math.round(Math.min(width / 30, MAX_FLAKES))
       flakes = Array.from({ length: count }, () => spawnFlake(true))
     }
 
