@@ -24,11 +24,11 @@ export const dynamic = 'force-dynamic'
 
 export const metadata: Metadata = {
   title: `Акция ${PROMO_DATES_LABEL} | LariBrand`,
-  description: `Четыре комбо-ухода для волос по специальной цене в LariBrand: гладкость и блеск, глубокое восстановление, обновление формы. С 15 по 22 ноября 2026 года.`,
+  description: `Шесть комбо-уходов для волос по специальной цене в LariBrand: абсолютное счастье, питательная терапия, глубокое восстановление, холодная реконструкция, обновление формы. С 1 по 31 декабря 2026 года.`,
   alternates: { canonical: 'https://laribrand.ru/promo' },
   openGraph: {
     title: `Специальное предложение ${PROMO_DATES_LABEL} | LariBrand`,
-    description: 'Четыре комбо для волос с выгодой до 60%. Выберите своё в LariBrand.',
+    description: 'Шесть комбо для волос с выгодой до 70%. Выберите своё в LariBrand.',
     images: [{ url: PROMO_MEDIA.campaignCover, width: 1080, height: 1920 }],
   },
 }
@@ -47,7 +47,7 @@ function InactivePromo({ scheduled = false }: { scheduled?: boolean }) {
           </h1>
           <p className="max-w-[490px] text-lg leading-relaxed text-[#654B3B]">
             {scheduled
-              ? `Четыре комбо-ухода для ваших волос будут доступны ${PROMO_PERIOD_LABEL} по саратовскому времени.`
+              ? `Шесть комбо-уходов для ваших волос будут доступны ${PROMO_PERIOD_LABEL} по саратовскому времени.`
               : 'Спасибо, что провели эти дни с LariBrand. Будем рады видеть вас снова.'}
           </p>
         </div>
@@ -75,7 +75,7 @@ function ActivePromo() {
               {PROMO_HEADLINE}
             </h1>
             <p className="mb-7 max-w-[540px] text-[clamp(17px,2vw,21px)] leading-[1.55] text-[#604633]">
-              Четыре комбо-ухода: от гладкости и блеска до глубокого восстановления. Выберите своё предложение {PROMO_PERIOD_LABEL}.
+              Шесть комбо-уходов: от абсолютного счастья до холодной реконструкции. Выберите своё предложение {PROMO_PERIOD_LABEL}.
             </p>
             <div className="mb-8 flex flex-wrap items-center gap-4">
               <BookingButton href={bookingHref} placement="promo" className={primaryButton}>Записаться</BookingButton>
@@ -97,7 +97,7 @@ function ActivePromo() {
           <div className="mb-12 flex flex-col gap-5 border-b border-[#9B765B]/30 pb-8 md:mb-16 md:flex-row md:items-end md:justify-between">
             <div>
               <p className="mb-3 text-[12px] uppercase tracking-[.28em] text-[#906644]">Выберите своё</p>
-              <h2 id="offers-title" className="font-forum text-[clamp(40px,5vw,68px)] leading-none">Четыре повода сиять</h2>
+              <h2 id="offers-title" className="font-forum text-[clamp(40px,5vw,68px)] leading-none">Шесть поводов сиять</h2>
             </div>
             <p className="max-w-[320px] text-[16px] leading-relaxed text-[#6F5340]">Каждое комбо — маленькое событие для ваших волос.</p>
           </div>

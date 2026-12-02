@@ -129,13 +129,13 @@ export default function PromoPopup() {
 
         <div className="max-h-[calc(100dvh-24px)] overflow-y-auto p-5 pt-0 sm:p-9 sm:pt-0 md:p-10 md:pt-14">
           <div className="relative -mx-5 mb-4 h-[132px] overflow-hidden bg-[#E9DCC4] sm:-mx-9 md:hidden">
-            <Image src={PROMO_MEDIA.campaignCover} alt="" fill priority sizes="(max-width: 768px) 100vw, 470px" className="object-cover object-[center_18%]" />
+            <Image src={PROMO_MEDIA.campaignCover} alt="" fill priority sizes="(max-width: 768px) 100vw, 470px" className="object-cover object-[center_78%]" />
             <div className="absolute inset-x-0 bottom-0 h-14 bg-gradient-to-t from-[#F8F3E7] to-transparent" />
           </div>
           <p className="mb-3 text-[11px] uppercase tracking-[.25em] text-[#986B46] sm:mb-4">Ваше приглашение · {PROMO_DATES_LABEL}</p>
           <h2 id="promo-popup-title" className="mb-3 max-w-[420px] font-forum text-[clamp(34px,4vw,54px)] leading-[1.02] sm:mb-4">{PROMO_HEADLINE}</h2>
           <p id="promo-popup-description" className="mb-5 max-w-[420px] text-[17px] leading-relaxed text-[#6A4D39] sm:mb-6">
-            Четыре комбо для волос по специальной цене: гладкость и блеск, восстановление, обновление формы и осенний уход.
+            Шесть комбо для волос по специальной цене: абсолютное счастье, питательная терапия, глубокое восстановление и холодная реконструкция.
           </p>
           <div className="mb-5 grid grid-cols-2 gap-3 border-y border-[#B59573]/40 py-4 sm:mb-6 sm:py-5">
             <div><span className="block font-forum text-[30px] leading-none text-[#A46D12]">{PROMO_OFFERS_COUNT}</span><span className="text-[13px] text-[#72553F]">комбо на выбор</span></div>
