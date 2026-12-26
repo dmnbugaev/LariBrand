@@ -38,4 +38,4 @@ export const BUSINESS = {
 } as const
 
 export const BOOKING_URL =
-  'https://n782275.yclients.com/company/734555/personal/menu?o='
+  'https://n782275.yclients.ru/company/734555/personal/menu?o='

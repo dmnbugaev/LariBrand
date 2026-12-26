@@ -1,7 +1,7 @@
 const ALLOWED_EXTERNAL_HOSTS = new Set([
   'api.whatsapp.com',
   'max.ru',
-  'n782275.yclients.com',
+  'n782275.yclients.ru',
   't.me',
   'vk.com',
   'yandex.ru',
