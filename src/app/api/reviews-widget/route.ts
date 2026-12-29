@@ -32,6 +32,9 @@ export async function GET() {
           'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0 Safari/537.36',
         'Accept-Language': 'ru,en;q=0.9',
       },
+      // 4 секунды на апстрим: если Яндекс тормозит, отдаём редирект на
+      // оригинальный виджет, а не заставляем пользователя ждать.
+      signal: AbortSignal.timeout(4000),
       next: { revalidate: 3600 },
     })
     if (!res.ok) throw new Error(`Widget fetch failed: ${res.status}`)

@@ -55,6 +55,12 @@ const uploadHeaders = [
 const nextConfig = {
   poweredByHeader: false,
   productionBrowserSourceMaps: false,
+  // Оптимизация картинок: современный формат и долгий кэш отрендеренных
+  // вариантов, чтобы исходники по 3–4 МБ не перекодировались на каждый запрос.
+  images: {
+    formats: ['image/avif', 'image/webp'],
+    minimumCacheTTL: 60 * 60 * 24 * 30,
+  },
   async headers() {
     if (!isProduction) {
       return [

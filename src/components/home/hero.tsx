@@ -56,6 +56,7 @@ export default function Hero() {
             src={content.hero_image}
             alt="LariBrand — дом эстетики волос"
             fill
+            sizes="(max-width: 600px) 100vw, 500px"
             className="object-cover"
             priority
           />
